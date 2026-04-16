@@ -55,7 +55,7 @@ def get_response(user_input):
 
     return "I can help you explore how AI is used in different industries. What area are you interested in?"
 
-@app.get("/")
+@app.api_route("/", methods=["GET", "HEAD"])
 def home():
     return {"message": "AI Business Assistant API is running"}
 
